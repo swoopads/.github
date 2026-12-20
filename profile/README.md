@@ -17,7 +17,8 @@
 ## Start building
 
 - **Docs:** [docs.swoopads.xyz](https://docs.swoopads.xyz/)
-- **npm organisation:** [@swoopads](https://www.npmjs.com/org/swoopads), packages publishing soon
+- **npm:** `npm i @swoopads/sdk`
+- **npm organisation:** [@swoopads](https://www.npmjs.com/org/swoopads)
 - **Agent skill:** `npx skills add docs.swoopads.xyz` ([how](https://docs.swoopads.xyz/ai-agents/))
 
 ---
